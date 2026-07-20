@@ -1,0 +1,17 @@
+# Per-client engagement data — never commit client info
+output/
+clients/
+*.json
+!package.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
